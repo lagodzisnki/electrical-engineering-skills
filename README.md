@@ -49,4 +49,4 @@ Prepared by **Eko Elprom sp. z o.o.**
 
 ## License
 
-Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [LICENSE](LICENSE).
+Licensed under the MIT License. See [LICENSE](LICENSE).
